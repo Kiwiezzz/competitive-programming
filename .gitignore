@@ -1,0 +1,29 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+*.dSYM/
+
+# Local test I/O files
+in.txt
+out.txt
+input.txt
+output.txt
+err.txt
+
+# Editor and OS files
+.vscode/
+.vs/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache (if Python solutions are added later)
+__pycache__/
+*.pyc
+.venv/
